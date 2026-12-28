@@ -1,0 +1,26 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://${PGHOST}:${PGPORT}/${PGDATABASE}
+    username: ${PGUSER}
+    password: ${PGPASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: ${DDLAUTO:update}
+      debug: false
+  ai:
+    google:
+      genai:
+        api-key: ${GOOGLE_API_KEY}
+springdoc:
+  swagger-ui:
+    path: /documentation
+    disable-swagger-default-url: true
+    persistAuthorization: true
+
+
+
+
+security:
+  token:
+    secret-user: SUPERTICKET@2024
